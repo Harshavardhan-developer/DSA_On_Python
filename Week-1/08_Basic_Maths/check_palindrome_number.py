@@ -14,4 +14,3 @@ if n == x:
     print("Palindrome")
 else:
     print("Not Palindrome")
-
